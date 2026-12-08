@@ -1,13 +1,13 @@
 ---
 name: pipelines
-description: Puts the other open-gtm skills on a schedule once each has run by hand. Fourteen scheduled-task recipes (prospecting, cold email drafts, the open-source queue, guides, Search Console, the weekly scoreboard, social drafts and publishing, the AI answer panel and monthly re-check, tracking re-tests, listing checks, ads reviews, the launch-day watch), filled from the company profile into prompts that stand on their own, for Claude Code scheduled tasks or cron with any agent. Also the tools that keep unattended runs safe: the numbered approval grammar, sign-offs bound to a hash of the exact text, ledgers, locks, and stop and restart. Use when someone wants go-to-market work to run daily or weekly, sets up a scheduled task, or asks how unattended runs get approved. Not for running a skill the first time: do that by hand with the skill itself.
+description: Puts the other open-gtm skills on a schedule once each has run by hand, and shows the results on a go-to-market dashboard. Fifteen scheduled-task recipes (prospecting, cold email drafts, the open-source queue, guides, Search Console, the weekly scoreboard, social drafts and publishing, the AI answer panel and monthly re-check, tracking re-tests, listing checks, ads reviews, the launch-day watch, the daily dashboard), filled from the company profile into prompts that stand on their own, for Claude Code scheduled tasks or cron with any agent. Also the tools that keep unattended runs safe: the numbered approval grammar, sign-offs bound to a hash of the exact text, ledgers, locks, and stop and restart. Use when someone wants go-to-market work to run daily or weekly, sets up a scheduled task, asks how unattended runs get approved, or wants a dashboard of their AI answer visibility, search and signups. Not for running a skill the first time: do that by hand with the skill itself.
 ---
 
 # pipelines
 
 Every recipe here is a skill's own procedure, put on a clock. The approver still approves every item that reaches a person; the schedule only makes sure the drafts, reads and checks are ready when they look.
 
-Read `gtm/profile.md` first (run the start skill if there is none). This skill writes to `gtm/pipelines/`, `gtm/social/` and `gtm/private/runs/`.
+Read `gtm/profile.md` first (run the start skill if there is none). This skill writes to `gtm/pipelines/`, `gtm/social/`, `gtm/private/runs/` and `gtm/private/dashboard/`.
 
 ## Rules that apply here
 
@@ -24,6 +24,8 @@ Read `gtm/profile.md` first (run the start skill if there is none). This skill w
 | `scripts/recipe_check.py` | `list` the recipes; `check` them (front matter, cron, placeholders, every path they name); `fill` one from the profile into a prompt with no placeholders left, and print the schedule to set |
 | `scripts/approvals.py` | reads an approval reply to a numbered queue: `send 1-4, 7`, `all except 3`, `don't send 2`, `reject 5`, `posted 8`, `edit 6: <text>` |
 | `scripts/social.py` | the sign-off and publish tool for the company's X and LinkedIn posts: check, sign, next, gate, set, recheck, expire, stop, restart, locks |
+| `scripts/dashboard_data.py` | gathers what the other skills wrote into the dashboard's data file; estimates nothing and keeps private rows private |
+| `dashboard/` | the dashboard template (Vite and React, with free Arc UI components), built into one HTML file |
 
 ## 1. Choose the recipes
 
@@ -45,6 +47,7 @@ Read `gtm/profile.md` first (run the start skill if there is none). This skill w
 | `ads-review-weekly` | Tuesdays 08:00 while ads run | paid-ads | no |
 | `social-morning` | daily 07:15 | this skill | yes |
 | `social-publish` | 10:00, 13:00, 16:00 | this skill | no |
+| `dashboard-daily` | daily 08:00 | this skill | no |
 
 Times are local to the approver's timezone. Move them to suit the approver's day, keeping browser tasks at least 15 minutes apart.
 
@@ -78,7 +81,11 @@ If the profile has X or LinkedIn on for the company's own accounts, set up `gtm/
 
 Every queue is numbered, and every reply is read with `approvals.py` and by reading it yourself; `references/approval-patterns.md` has the grammar and the patterns (hash-bound sign-offs, ledgers, locks, compare-and-set, stop and restart, holds).
 
-## 6. Keep it running
+## 6. The dashboard
+
+Set up `gtm/private/dashboard/` once as `references/dashboard.md` says, build it by hand, open `dist/dashboard.html` with the approver, then schedule `dashboard-daily`. It shows only what the skills wrote, each number with its source and date; a section with nothing behind it says which recipe fills it.
+
+## 7. Keep it running
 
 Weekly, read the run records in `gtm/private/runs/` and each task's History in the app, as `references/keeping-it-running.md` says: tasks that did not run, runs that died, the same failure twice. Fix the recipe, `check`, fill again, replace the prompt, and run it once by hand.
 
@@ -88,3 +95,4 @@ Weekly, read the run records in `gtm/private/runs/` and each task's History in t
 - Each task exists with the approver's yes, ran once by hand without stalling, and left a run record.
 - `gtm/pipelines/schedule.md` lists every task.
 - For social: `social.py check` passes on the first day file, and the first post went out through `gate` with its link recorded.
+- The dashboard builds from the company's own `gtm/` folder, and the approver has opened it.

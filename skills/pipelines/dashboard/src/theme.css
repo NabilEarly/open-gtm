@@ -1,0 +1,52 @@
+/* open-gtm on top of Arc's tokens: system fonts (nothing loads from the network), the cobalt accent,
+   and a chart palette checked for colorblind separation on both surfaces. */
+:root {
+  --font-display: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-body: var(--font-display);
+  --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  --background: #f4f3ef;
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --surface-muted: #f1f0ec;
+  --border: #e6e4de;
+  --border-subtle: #efeee9;
+  --accent: #2b46ff;
+  --accent-strong: #1d33c9;
+  --accent-subtle: rgb(43 70 255 / .1);
+  --accent-foreground: #ffffff;
+  --control-on: #2b46ff;
+  --series-1: #2b46ff;
+  --series-2: #eb6834;
+  --series-3: #1baf7a;
+  --series-4: #eda100;
+  --series-5: #e87ba4;
+}
+
+:root[data-theme="dark"] {
+  --background: #0e0f11;
+  --surface: #16171a;
+  --surface-raised: #1c1d21;
+  --surface-muted: #202126;
+  --border: #25262b;
+  --border-subtle: #1d1e22;
+  --border-strong: #3a3c42;
+  --foreground: #f2f1ee;
+  --text-secondary: #b9b8b3;
+  --text-muted: #8d8c88;
+  --accent: #5d74ff;
+  --accent-strong: #aab6ff;
+  --accent-subtle: rgb(93 116 255 / .18);
+  --accent-foreground: #ffffff;
+  --control-on: #5d74ff;
+  --control-fill: #5d74ff;
+  --series-1: #5d74ff;
+  --series-2: #d95926;
+  --series-3: #199e70;
+  --series-4: #c98500;
+  --series-5: #d55181;
+}
+
+html, body { margin: 0; background: var(--background); color: var(--foreground); }
+body { font-family: var(--font-body); font-size: var(--text-base); line-height: var(--leading-body); letter-spacing: var(--tracking-body); -webkit-font-smoothing: antialiased; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

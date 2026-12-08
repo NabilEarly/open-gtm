@@ -70,7 +70,7 @@ mkdir -p ~/.agents/skills && ln -s ~/open-gtm/skills/* ~/.agents/skills/
 
 Codex and Gemini CLI read `~/.agents/skills`. Cursor reads `~/.cursor/skills`, so link the skills there as well. Any other agent: add one line to your project's `AGENTS.md` saying "Go-to-market skills live in ~/open-gtm; read ~/open-gtm/AGENTS.md first." (Skill folders checked on 7 December 2026.)
 
-Install all nine skills together, because some call each other's scripts. The scripts need Python 3.9 or later and nothing else. Node 18+ is only needed to test the cold-email sending script, and Chrome only to render ad images.
+Install all nine skills together, because some call each other's scripts. The scripts need Python 3.9 or later and nothing else. Node is only needed to test the cold-email sending script (18 or later) and to build the dashboard (20.19 or later), and Chrome only to render ad images.
 
 ## Start in 30 minutes
 
@@ -129,7 +129,7 @@ Paid acquisition in the order that avoids wasting money. A readiness check comes
 
 ### [pipelines](skills/pipelines/)
 
-Fourteen scheduled-task recipes that run the rest every day once each skill has run by hand: prospecting, evidence and drafts, the open-source queue, guides, the Search Console read, the AI answer panel and its monthly re-check, the weekly scoreboard, social drafts and publishing, tracking re-tests, listing checks, ads reviews and the launch-day watch. Each is filled from your profile into a prompt that stands on its own, for Claude Code scheduled tasks or for cron with any agent. It also includes the patterns that keep unattended runs safe: numbered queues read with one shared grammar, sign-offs bound to a hash of the exact text, append-only ledgers, locks, and stop and restart.
+Fifteen scheduled-task recipes that run the rest every day once each skill has run by hand: prospecting, evidence and drafts, the open-source queue, guides, the Search Console read, the AI answer panel and its monthly re-check, the weekly scoreboard, social drafts and publishing, tracking re-tests, listing checks, ads reviews and the launch-day watch. Each is filled from your profile into a prompt that stands on its own, for Claude Code scheduled tasks or for cron with any agent. A daily recipe rebuilds a go-to-market dashboard: how often AI answers recommend you, Search Console, signups by first-touch source and every buyer question, in one HTML file that opens offline. It also includes the patterns that keep unattended runs safe: numbered queues read with one shared grammar, sign-offs bound to a hash of the exact text, append-only ledgers, locks, and stop and restart.
 
 ## What it costs to run
 
@@ -149,6 +149,7 @@ Fourteen scheduled-task recipes that run the rest every day once each skill has 
 | An image model for ad backgrounds | Optional: a ChatGPT plan, an image API paid per image, or none (backgrounds drawn in code) | paid-ads |
 | Ads | Your budget, only after the readiness check passes | paid-ads |
 | Scheduled runs | Part of your agent plan's usage; local tasks need the computer awake | pipelines |
+| The dashboard | Free: built locally from your own files, nothing hosted | pipelines |
 
 ## What it never does on its own
 
@@ -175,7 +176,7 @@ open-gtm/
 │   ├── oss-outreach/   targets, proof, issue templates, the outreach pipeline
 │   ├── launches/       platform table, launch kits, listing register, checks
 │   ├── paid-ads/       readiness, payback math, channel playbooks, ad renderer
-│   └── pipelines/      scheduled-task recipes, approval patterns, publish tool
+│   └── pipelines/      scheduled-task recipes, approval patterns, publish tool, dashboard
 ├── evals/              plugin eval cases: each skill's trigger, unrelated requests, tracking gates
 ├── assets/             the images in this README, drawn in code
 └── tools/              repo checks and the asset builder

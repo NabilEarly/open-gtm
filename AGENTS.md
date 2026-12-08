@@ -74,7 +74,7 @@ Scripts are Python 3.9 or later with the standard library only. Run them from th
 python3 <path-to-open-gtm>/skills/<skill>/scripts/<script>.py --help
 ```
 
-The cold-email sending script is Google Apps Script; its offline tests need Node 18 or later. Rendering ad images needs a local Chrome or Chromium (set `CHROME` to its path if it is not found).
+The cold-email sending script is Google Apps Script; its offline tests need Node 18 or later. The dashboard in `skills/pipelines/dashboard/` is a Vite app that needs Node 20.19 or later (`npm ci`, then `npm run build`). Rendering ad images needs a local Chrome or Chromium (set `CHROME` to its path if it is not found).
 
 Each skill's `SKILL.md` lists its scripts and when to run them.
 

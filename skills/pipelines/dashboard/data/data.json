@@ -1,0 +1,2239 @@
+{
+ "version": 1,
+ "sample": true,
+ "generated": "2026-12-08",
+ "company": {
+  "name": "Ledgerloop",
+  "website": "https://ledgerloop.example",
+  "timezone": "America/New_York"
+ },
+ "ai": {
+  "available": true,
+  "own": "Ledgerloop",
+  "source": "gtm/aeo/panel/2026-12-07.jsonl, asked through each engine's API with web search on",
+  "read": "2026-12-07",
+  "engine_names": {
+   "anthropic": "Claude",
+   "gemini": "Gemini",
+   "openai": "ChatGPT",
+   "perplexity": "Perplexity"
+  },
+  "weeks": [
+   {
+    "week": "2026-10-19",
+    "total": {
+     "answers": 48,
+     "judged": 48,
+     "named": 16,
+     "cited": 7,
+     "pulled": 20,
+     "recommended": 3,
+     "first": 1
+    },
+    "engines": {
+     "anthropic": {
+      "answers": 12,
+      "judged": 12,
+      "named": 3,
+      "cited": 3,
+      "pulled": 5,
+      "recommended": 0,
+      "first": 0
+     },
+     "gemini": {
+      "answers": 12,
+      "judged": 12,
+      "named": 4,
+      "cited": 1,
+      "pulled": 7,
+      "recommended": 1,
+      "first": 0
+     },
+     "openai": {
+      "answers": 12,
+      "judged": 12,
+      "named": 4,
+      "cited": 2,
+      "pulled": 2,
+      "recommended": 1,
+      "first": 1
+     },
+     "perplexity": {
+      "answers": 12,
+      "judged": 12,
+      "named": 5,
+      "cited": 1,
+      "pulled": 6,
+      "recommended": 1,
+      "first": 0
+     }
+    },
+    "cost_usd": 0.71
+   },
+   {
+    "week": "2026-10-26",
+    "total": {
+     "answers": 48,
+     "judged": 48,
+     "named": 19,
+     "cited": 11,
+     "pulled": 18,
+     "recommended": 7,
+     "first": 3
+    },
+    "engines": {
+     "anthropic": {
+      "answers": 12,
+      "judged": 12,
+      "named": 2,
+      "cited": 2,
+      "pulled": 2,
+      "recommended": 1,
+      "first": 0
+     },
+     "gemini": {
+      "answers": 12,
+      "judged": 12,
+      "named": 4,
+      "cited": 1,
+      "pulled": 6,
+      "recommended": 1,
+      "first": 0
+     },
+     "openai": {
+      "answers": 12,
+      "judged": 12,
+      "named": 5,
+      "cited": 4,
+      "pulled": 5,
+      "recommended": 1,
+      "first": 1
+     },
+     "perplexity": {
+      "answers": 12,
+      "judged": 12,
+      "named": 8,
+      "cited": 4,
+      "pulled": 5,
+      "recommended": 4,
+      "first": 2
+     }
+    },
+    "cost_usd": 0.71
+   },
+   {
+    "week": "2026-11-02",
+    "total": {
+     "answers": 48,
+     "judged": 48,
+     "named": 19,
+     "cited": 17,
+     "pulled": 23,
+     "recommended": 10,
+     "first": 6
+    },
+    "engines": {
+     "anthropic": {
+      "answers": 12,
+      "judged": 12,
+      "named": 2,
+      "cited": 4,
+      "pulled": 5,
+      "recommended": 2,
+      "first": 2
+     },
+     "gemini": {
+      "answers": 12,
+      "judged": 12,
+      "named": 4,
+      "cited": 1,
+      "pulled": 4,
+      "recommended": 0,
+      "first": 0
+     },
+     "openai": {
+      "answers": 12,
+      "judged": 12,
+      "named": 6,
+      "cited": 6,
+      "pulled": 8,
+      "recommended": 2,
+      "first": 1
+     },
+     "perplexity": {
+      "answers": 12,
+      "judged": 12,
+      "named": 7,
+      "cited": 6,
+      "pulled": 6,
+      "recommended": 6,
+      "first": 3
+     }
+    },
+    "cost_usd": 0.76
+   },
+   {
+    "week": "2026-11-09",
+    "total": {
+     "answers": 48,
+     "judged": 48,
+     "named": 22,
+     "cited": 17,
+     "pulled": 24,
+     "recommended": 10,
+     "first": 5
+    },
+    "engines": {
+     "anthropic": {
+      "answers": 12,
+      "judged": 12,
+      "named": 3,
+      "cited": 2,
+      "pulled": 3,
+      "recommended": 0,
+      "first": 0
+     },
+     "gemini": {
+      "answers": 12,
+      "judged": 12,
+      "named": 5,
+      "cited": 3,
+      "pulled": 6,
+      "recommended": 3,
+      "first": 2
+     },
+     "openai": {
+      "answers": 12,
+      "judged": 12,
+      "named": 8,
+      "cited": 6,
+      "pulled": 8,
+      "recommended": 4,
+      "first": 2
+     },
+     "perplexity": {
+      "answers": 12,
+      "judged": 12,
+      "named": 6,
+      "cited": 6,
+      "pulled": 7,
+      "recommended": 3,
+      "first": 1
+     }
+    },
+    "cost_usd": 0.8
+   },
+   {
+    "week": "2026-11-16",
+    "total": {
+     "answers": 48,
+     "judged": 48,
+     "named": 31,
+     "cited": 19,
+     "pulled": 26,
+     "recommended": 15,
+     "first": 6
+    },
+    "engines": {
+     "anthropic": {
+      "answers": 12,
+      "judged": 12,
+      "named": 5,
+      "cited": 5,
+      "pulled": 6,
+      "recommended": 2,
+      "first": 1
+     },
+     "gemini": {
+      "answers": 12,
+      "judged": 12,
+      "named": 8,
+      "cited": 3,
+      "pulled": 6,
+      "recommended": 3,
+      "first": 1
+     },
+     "openai": {
+      "answers": 12,
+      "judged": 12,
+      "named": 8,
+      "cited": 2,
+      "pulled": 5,
+      "recommended": 3,
+      "first": 1
+     },
+     "perplexity": {
+      "answers": 12,
+      "judged": 12,
+      "named": 10,
+      "cited": 9,
+      "pulled": 9,
+      "recommended": 7,
+      "first": 3
+     }
+    },
+    "cost_usd": 0.8
+   },
+   {
+    "week": "2026-11-23",
+    "total": {
+     "answers": 48,
+     "judged": 48,
+     "named": 30,
+     "cited": 19,
+     "pulled": 24,
+     "recommended": 12,
+     "first": 7
+    },
+    "engines": {
+     "anthropic": {
+      "answers": 12,
+      "judged": 12,
+      "named": 9,
+      "cited": 3,
+      "pulled": 5,
+      "recommended": 0,
+      "first": 0
+     },
+     "gemini": {
+      "answers": 12,
+      "judged": 12,
+      "named": 7,
+      "cited": 1,
+      "pulled": 3,
+      "recommended": 3,
+      "first": 2
+     },
+     "openai": {
+      "answers": 12,
+      "judged": 12,
+      "named": 5,
+      "cited": 6,
+      "pulled": 7,
+      "recommended": 2,
+      "first": 2
+     },
+     "perplexity": {
+      "answers": 12,
+      "judged": 12,
+      "named": 9,
+      "cited": 9,
+      "pulled": 9,
+      "recommended": 7,
+      "first": 3
+     }
+    },
+    "cost_usd": 0.71
+   },
+   {
+    "week": "2026-11-30",
+    "total": {
+     "answers": 48,
+     "judged": 48,
+     "named": 30,
+     "cited": 20,
+     "pulled": 28,
+     "recommended": 12,
+     "first": 5
+    },
+    "engines": {
+     "anthropic": {
+      "answers": 12,
+      "judged": 12,
+      "named": 7,
+      "cited": 4,
+      "pulled": 6,
+      "recommended": 1,
+      "first": 0
+     },
+     "gemini": {
+      "answers": 12,
+      "judged": 12,
+      "named": 5,
+      "cited": 1,
+      "pulled": 3,
+      "recommended": 2,
+      "first": 0
+     },
+     "openai": {
+      "answers": 12,
+      "judged": 12,
+      "named": 8,
+      "cited": 6,
+      "pulled": 9,
+      "recommended": 4,
+      "first": 2
+     },
+     "perplexity": {
+      "answers": 12,
+      "judged": 12,
+      "named": 10,
+      "cited": 9,
+      "pulled": 10,
+      "recommended": 5,
+      "first": 3
+     }
+    },
+    "cost_usd": 0.74
+   },
+   {
+    "week": "2026-12-07",
+    "total": {
+     "answers": 48,
+     "judged": 48,
+     "named": 34,
+     "cited": 25,
+     "pulled": 35,
+     "recommended": 23,
+     "first": 4
+    },
+    "engines": {
+     "anthropic": {
+      "answers": 12,
+      "judged": 12,
+      "named": 8,
+      "cited": 7,
+      "pulled": 8,
+      "recommended": 5,
+      "first": 1
+     },
+     "gemini": {
+      "answers": 12,
+      "judged": 12,
+      "named": 9,
+      "cited": 4,
+      "pulled": 8,
+      "recommended": 5,
+      "first": 1
+     },
+     "openai": {
+      "answers": 12,
+      "judged": 12,
+      "named": 8,
+      "cited": 4,
+      "pulled": 7,
+      "recommended": 4,
+      "first": 1
+     },
+     "perplexity": {
+      "answers": 12,
+      "judged": 12,
+      "named": 9,
+      "cited": 10,
+      "pulled": 12,
+      "recommended": 9,
+      "first": 1
+     }
+    },
+    "cost_usd": 0.82
+   }
+  ],
+  "questions": [
+   {
+    "key": "q01",
+    "question": "best invoicing software for small agencies",
+    "engines": {
+     "openai": {
+      "named": false,
+      "cited": true,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     },
+     "anthropic": {
+      "named": true,
+      "cited": true,
+      "recommended": true,
+      "position": 2,
+      "judged": true
+     },
+     "perplexity": {
+      "named": true,
+      "cited": true,
+      "recommended": true,
+      "position": 3,
+      "judged": true
+     },
+     "gemini": {
+      "named": true,
+      "cited": true,
+      "recommended": true,
+      "position": 2,
+      "judged": true
+     }
+    },
+    "recommended_by": 3,
+    "judged_by": 4,
+    "instead": [
+     "Invoicely Pro",
+     "PaidLater",
+     "Billstack"
+    ]
+   },
+   {
+    "key": "q02",
+    "question": "how to get clients to pay invoices on time",
+    "engines": {
+     "openai": {
+      "named": true,
+      "cited": false,
+      "recommended": true,
+      "position": 2,
+      "judged": true
+     },
+     "anthropic": {
+      "named": false,
+      "cited": false,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     },
+     "perplexity": {
+      "named": false,
+      "cited": true,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     },
+     "gemini": {
+      "named": false,
+      "cited": false,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     }
+    },
+    "recommended_by": 1,
+    "judged_by": 4,
+    "instead": [
+     "Invoicely Pro",
+     "Billstack",
+     "PaidLater"
+    ]
+   },
+   {
+    "key": "q03",
+    "question": "invoicing tool that sends automatic payment reminders",
+    "engines": {
+     "openai": {
+      "named": true,
+      "cited": true,
+      "recommended": true,
+      "position": 1,
+      "judged": true
+     },
+     "anthropic": {
+      "named": true,
+      "cited": true,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     },
+     "perplexity": {
+      "named": true,
+      "cited": true,
+      "recommended": true,
+      "position": 2,
+      "judged": true
+     },
+     "gemini": {
+      "named": true,
+      "cited": true,
+      "recommended": true,
+      "position": 2,
+      "judged": true
+     }
+    },
+    "recommended_by": 3,
+    "judged_by": 4,
+    "instead": [
+     "Billstack",
+     "Invoicely Pro"
+    ]
+   },
+   {
+    "key": "q04",
+    "question": "alternatives to Invoicely Pro for a design agency",
+    "engines": {
+     "openai": {
+      "named": true,
+      "cited": false,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     },
+     "anthropic": {
+      "named": false,
+      "cited": true,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     },
+     "perplexity": {
+      "named": true,
+      "cited": true,
+      "recommended": true,
+      "position": 2,
+      "judged": true
+     },
+     "gemini": {
+      "named": true,
+      "cited": false,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     }
+    },
+    "recommended_by": 1,
+    "judged_by": 4,
+    "instead": [
+     "Billstack",
+     "Invoicely Pro",
+     "PaidLater"
+    ]
+   },
+   {
+    "key": "q05",
+    "question": "cheapest invoicing software for a 5-person agency",
+    "engines": {
+     "openai": {
+      "named": false,
+      "cited": false,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     },
+     "anthropic": {
+      "named": true,
+      "cited": true,
+      "recommended": true,
+      "position": 2,
+      "judged": true
+     },
+     "perplexity": {
+      "named": true,
+      "cited": true,
+      "recommended": true,
+      "position": 2,
+      "judged": true
+     },
+     "gemini": {
+      "named": true,
+      "cited": false,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     }
+    },
+    "recommended_by": 2,
+    "judged_by": 4,
+    "instead": [
+     "Billstack",
+     "PaidLater",
+     "Invoicely Pro"
+    ]
+   },
+   {
+    "key": "q06",
+    "question": "how to charge late fees on client invoices",
+    "engines": {
+     "openai": {
+      "named": true,
+      "cited": false,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     },
+     "anthropic": {
+      "named": true,
+      "cited": false,
+      "recommended": true,
+      "position": 1,
+      "judged": true
+     },
+     "perplexity": {
+      "named": true,
+      "cited": true,
+      "recommended": true,
+      "position": 2,
+      "judged": true
+     },
+     "gemini": {
+      "named": true,
+      "cited": false,
+      "recommended": true,
+      "position": 2,
+      "judged": true
+     }
+    },
+    "recommended_by": 3,
+    "judged_by": 4,
+    "instead": [
+     "Billstack",
+     "Invoicely Pro",
+     "PaidLater"
+    ]
+   },
+   {
+    "key": "q07",
+    "question": "invoice software that reconciles with bank feeds",
+    "engines": {
+     "openai": {
+      "named": true,
+      "cited": false,
+      "recommended": true,
+      "position": 2,
+      "judged": true
+     },
+     "anthropic": {
+      "named": true,
+      "cited": true,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     },
+     "perplexity": {
+      "named": true,
+      "cited": true,
+      "recommended": true,
+      "position": 1,
+      "judged": true
+     },
+     "gemini": {
+      "named": true,
+      "cited": true,
+      "recommended": true,
+      "position": 2,
+      "judged": true
+     }
+    },
+    "recommended_by": 3,
+    "judged_by": 4,
+    "instead": [
+     "PaidLater",
+     "Invoicely Pro",
+     "Billstack"
+    ]
+   },
+   {
+    "key": "q08",
+    "question": "Billstack vs PaidLater for agencies",
+    "engines": {
+     "openai": {
+      "named": false,
+      "cited": true,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     },
+     "anthropic": {
+      "named": false,
+      "cited": false,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     },
+     "perplexity": {
+      "named": false,
+      "cited": false,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     },
+     "gemini": {
+      "named": false,
+      "cited": false,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     }
+    },
+    "recommended_by": 0,
+    "judged_by": 4,
+    "instead": [
+     "PaidLater",
+     "Invoicely Pro",
+     "Billstack"
+    ]
+   },
+   {
+    "key": "q09",
+    "question": "best way to invoice monthly retainers",
+    "engines": {
+     "openai": {
+      "named": true,
+      "cited": true,
+      "recommended": true,
+      "position": 2,
+      "judged": true
+     },
+     "anthropic": {
+      "named": true,
+      "cited": false,
+      "recommended": true,
+      "position": 3,
+      "judged": true
+     },
+     "perplexity": {
+      "named": true,
+      "cited": true,
+      "recommended": true,
+      "position": 2,
+      "judged": true
+     },
+     "gemini": {
+      "named": true,
+      "cited": true,
+      "recommended": true,
+      "position": 1,
+      "judged": true
+     }
+    },
+    "recommended_by": 4,
+    "judged_by": 4,
+    "instead": [
+     "Billstack",
+     "PaidLater",
+     "Invoicely Pro"
+    ]
+   },
+   {
+    "key": "q10",
+    "question": "track unpaid invoices for a small studio",
+    "engines": {
+     "openai": {
+      "named": true,
+      "cited": false,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     },
+     "anthropic": {
+      "named": true,
+      "cited": true,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     },
+     "perplexity": {
+      "named": true,
+      "cited": true,
+      "recommended": true,
+      "position": 2,
+      "judged": true
+     },
+     "gemini": {
+      "named": true,
+      "cited": false,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     }
+    },
+    "recommended_by": 1,
+    "judged_by": 4,
+    "instead": [
+     "Billstack",
+     "Invoicely Pro",
+     "PaidLater"
+    ]
+   },
+   {
+    "key": "q11",
+    "question": "automate recurring invoices for clients",
+    "engines": {
+     "openai": {
+      "named": true,
+      "cited": false,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     },
+     "anthropic": {
+      "named": true,
+      "cited": true,
+      "recommended": true,
+      "position": 2,
+      "judged": true
+     },
+     "perplexity": {
+      "named": true,
+      "cited": true,
+      "recommended": true,
+      "position": 3,
+      "judged": true
+     },
+     "gemini": {
+      "named": true,
+      "cited": false,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     }
+    },
+    "recommended_by": 2,
+    "judged_by": 4,
+    "instead": [
+     "Billstack",
+     "PaidLater",
+     "Invoicely Pro"
+    ]
+   },
+   {
+    "key": "q12",
+    "question": "invoicing app that takes card and ACH payments",
+    "engines": {
+     "openai": {
+      "named": false,
+      "cited": false,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     },
+     "anthropic": {
+      "named": false,
+      "cited": false,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     },
+     "perplexity": {
+      "named": false,
+      "cited": false,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     },
+     "gemini": {
+      "named": false,
+      "cited": false,
+      "recommended": false,
+      "position": null,
+      "judged": true
+     }
+    },
+    "recommended_by": 0,
+    "judged_by": 4,
+    "instead": [
+     "Invoicely Pro",
+     "PaidLater",
+     "Billstack"
+    ]
+   }
+  ],
+  "instead": [
+   {
+    "name": "Invoicely Pro",
+    "count": 19
+   },
+   {
+    "name": "PaidLater",
+    "count": 15
+   },
+   {
+    "name": "Billstack",
+    "count": 15
+   }
+  ],
+  "share_of_voice": [
+   {
+    "name": "Billstack",
+    "count": 34,
+    "share": 0.293
+   },
+   {
+    "name": "Invoicely Pro",
+    "count": 31,
+    "share": 0.267
+   },
+   {
+    "name": "PaidLater",
+    "count": 28,
+    "share": 0.241
+   },
+   {
+    "name": "Ledgerloop",
+    "count": 23,
+    "share": 0.198
+   }
+  ],
+  "open_ground": 2
+ },
+ "apps": {
+  "available": true,
+  "source": "gtm/aeo/runs/2026-12-monthly/results.json",
+  "read": "2026-12-07",
+  "runs": [
+   {
+    "run": "2026-11-monthly",
+    "scored": "2026-11-02",
+    "engines": {
+     "chatgpt": {
+      "recommended": 2,
+      "of": 10
+     },
+     "google-ai-mode": {
+      "recommended": 1,
+      "of": 10
+     },
+     "copilot": {
+      "recommended": 1,
+      "of": 10
+     }
+    }
+   },
+   {
+    "run": "2026-12-monthly",
+    "scored": "2026-12-07",
+    "engines": {
+     "chatgpt": {
+      "recommended": 4,
+      "of": 10
+     },
+     "google-ai-mode": {
+      "recommended": 2,
+      "of": 10
+     },
+     "copilot": {
+      "recommended": 3,
+      "of": 10
+     }
+    }
+   }
+  ]
+ },
+ "brave": {
+  "available": true,
+  "source": "gtm/aeo/brave-ranks.csv",
+  "read": "2026-12-07",
+  "questions": [
+   {
+    "id": "q01",
+    "question": "best invoicing software for small agencies",
+    "rank": 6,
+    "previous": 3
+   },
+   {
+    "id": "q02",
+    "question": "how to get clients to pay invoices on time",
+    "rank": 2,
+    "previous": null
+   },
+   {
+    "id": "q03",
+    "question": "invoicing tool that sends automatic payment reminders",
+    "rank": 2,
+    "previous": 3
+   },
+   {
+    "id": "q04",
+    "question": "alternatives to Invoicely Pro for a design agency",
+    "rank": 5,
+    "previous": 6
+   },
+   {
+    "id": "q05",
+    "question": "cheapest invoicing software for a 5-person agency",
+    "rank": null,
+    "previous": 7
+   },
+   {
+    "id": "q06",
+    "question": "how to charge late fees on client invoices",
+    "rank": 3,
+    "previous": null
+   },
+   {
+    "id": "q07",
+    "question": "invoice software that reconciles with bank feeds",
+    "rank": 6,
+    "previous": null
+   },
+   {
+    "id": "q08",
+    "question": "Billstack vs PaidLater for agencies",
+    "rank": 7,
+    "previous": 4
+   },
+   {
+    "id": "q09",
+    "question": "best way to invoice monthly retainers",
+    "rank": null,
+    "previous": 6
+   },
+   {
+    "id": "q10",
+    "question": "track unpaid invoices for a small studio",
+    "rank": null,
+    "previous": 4
+   },
+   {
+    "id": "q11",
+    "question": "automate recurring invoices for clients",
+    "rank": 2,
+    "previous": 3
+   },
+   {
+    "id": "q12",
+    "question": "invoicing app that takes card and ACH payments",
+    "rank": 1,
+    "previous": null
+   }
+  ]
+ },
+ "search": {
+  "available": true,
+  "source": "gtm/seo/search-console/2026-12-08.md, read in Search Console",
+  "read": "2026-12-08",
+  "latest": {
+   "indexed": {
+    "now": 290,
+    "before": 281
+   },
+   "not_indexed": {
+    "now": 92,
+    "before": 90
+   },
+   "discovered": {
+    "now": 26,
+    "before": 27
+   },
+   "crawled": {
+    "now": 12,
+    "before": 14
+   },
+   "clicks": {
+    "now": 85,
+    "before": 81
+   },
+   "impressions": {
+    "now": 6315,
+    "before": 5621
+   },
+   "position": {
+    "now": 24.7,
+    "before": 25
+   }
+  },
+  "history": [
+   {
+    "date": "2026-10-20",
+    "indexed": 198,
+    "not_indexed": 96,
+    "discovered": 54,
+    "crawled": 12,
+    "clicks": 45,
+    "impressions": 2496,
+    "position": 30.9
+   },
+   {
+    "date": "2026-10-27",
+    "indexed": 206,
+    "not_indexed": 97,
+    "discovered": 49,
+    "crawled": 12,
+    "clicks": 52,
+    "impressions": 2948,
+    "position": 29.6
+   },
+   {
+    "date": "2026-11-03",
+    "indexed": 223,
+    "not_indexed": 99,
+    "discovered": 51,
+    "crawled": 12,
+    "clicks": 55,
+    "impressions": 3498,
+    "position": 28.9
+   },
+   {
+    "date": "2026-11-10",
+    "indexed": 242,
+    "not_indexed": 96,
+    "discovered": 44,
+    "crawled": 12,
+    "clicks": 66,
+    "impressions": 4022,
+    "position": 28.3
+   },
+   {
+    "date": "2026-11-17",
+    "indexed": 248,
+    "not_indexed": 95,
+    "discovered": 41,
+    "crawled": 12,
+    "clicks": 70,
+    "impressions": 4398,
+    "position": 27.1
+   },
+   {
+    "date": "2026-11-24",
+    "indexed": 265,
+    "not_indexed": 90,
+    "discovered": 35,
+    "crawled": 12,
+    "clicks": 78,
+    "impressions": 5098,
+    "position": 26.2
+   },
+   {
+    "date": "2026-12-01",
+    "indexed": 281,
+    "not_indexed": 90,
+    "discovered": 27,
+    "crawled": 12,
+    "clicks": 81,
+    "impressions": 5621,
+    "position": 25
+   },
+   {
+    "date": "2026-12-08",
+    "indexed": 290,
+    "not_indexed": 92,
+    "discovered": 26,
+    "crawled": 12,
+    "clicks": 85,
+    "impressions": 6315,
+    "position": 24.7
+   }
+  ]
+ },
+ "signups": {
+  "available": true,
+  "source": "accounts export accounts-2026-12-07.csv, first-touch source",
+  "read": "2026-12-07",
+  "sources": [
+   "google",
+   "chatgpt.com",
+   "outbound",
+   "linkedin",
+   "other"
+  ],
+  "weeks": [
+   {
+    "week": "2026-09-14",
+    "signups": 16,
+    "activated": 8,
+    "by_source": {
+     "google": 6,
+     "chatgpt.com": 4,
+     "outbound": 0,
+     "linkedin": 2,
+     "other": 4
+    }
+   },
+   {
+    "week": "2026-09-21",
+    "signups": 19,
+    "activated": 8,
+    "by_source": {
+     "google": 11,
+     "chatgpt.com": 2,
+     "outbound": 4,
+     "linkedin": 0,
+     "other": 2
+    }
+   },
+   {
+    "week": "2026-09-28",
+    "signups": 18,
+    "activated": 10,
+    "by_source": {
+     "google": 6,
+     "chatgpt.com": 0,
+     "outbound": 2,
+     "linkedin": 3,
+     "other": 7
+    }
+   },
+   {
+    "week": "2026-10-05",
+    "signups": 28,
+    "activated": 11,
+    "by_source": {
+     "google": 7,
+     "chatgpt.com": 3,
+     "outbound": 4,
+     "linkedin": 4,
+     "other": 10
+    }
+   },
+   {
+    "week": "2026-10-12",
+    "signups": 27,
+    "activated": 10,
+    "by_source": {
+     "google": 11,
+     "chatgpt.com": 3,
+     "outbound": 4,
+     "linkedin": 3,
+     "other": 6
+    }
+   },
+   {
+    "week": "2026-10-19",
+    "signups": 32,
+    "activated": 10,
+    "by_source": {
+     "google": 12,
+     "chatgpt.com": 1,
+     "outbound": 4,
+     "linkedin": 7,
+     "other": 8
+    }
+   },
+   {
+    "week": "2026-10-26",
+    "signups": 35,
+    "activated": 11,
+    "by_source": {
+     "google": 14,
+     "chatgpt.com": 5,
+     "outbound": 6,
+     "linkedin": 1,
+     "other": 9
+    }
+   },
+   {
+    "week": "2026-11-02",
+    "signups": 39,
+    "activated": 13,
+    "by_source": {
+     "google": 14,
+     "chatgpt.com": 3,
+     "outbound": 7,
+     "linkedin": 9,
+     "other": 6
+    }
+   },
+   {
+    "week": "2026-11-09",
+    "signups": 59,
+    "activated": 18,
+    "by_source": {
+     "google": 10,
+     "chatgpt.com": 12,
+     "outbound": 8,
+     "linkedin": 5,
+     "other": 24
+    }
+   },
+   {
+    "week": "2026-11-16",
+    "signups": 46,
+    "activated": 25,
+    "by_source": {
+     "google": 15,
+     "chatgpt.com": 7,
+     "outbound": 5,
+     "linkedin": 7,
+     "other": 12
+    }
+   },
+   {
+    "week": "2026-11-23",
+    "signups": 51,
+    "activated": 26,
+    "by_source": {
+     "google": 19,
+     "chatgpt.com": 14,
+     "outbound": 7,
+     "linkedin": 3,
+     "other": 8
+    }
+   },
+   {
+    "week": "2026-11-30",
+    "signups": 54,
+    "activated": 22,
+    "by_source": {
+     "google": 22,
+     "chatgpt.com": 9,
+     "outbound": 7,
+     "linkedin": 3,
+     "other": 13
+    }
+   }
+  ]
+ },
+ "runs": {
+  "available": true,
+  "source": "gtm/private/runs/",
+  "read": "2026-12-08",
+  "tasks": [
+   {
+    "task": "aeo-panel-weekly",
+    "last": "2026-12-07 07:07",
+    "status": "done",
+    "detail": "done",
+    "runs": 10
+   },
+   {
+    "task": "cold-email-drafts-daily",
+    "last": "2026-12-07 07:07",
+    "status": "done",
+    "detail": "done",
+    "runs": 48
+   },
+   {
+    "task": "guides-daily",
+    "last": "2026-12-07 13:02",
+    "status": "done",
+    "detail": "done",
+    "runs": 204
+   },
+   {
+    "task": "oss-queue-daily",
+    "last": "2026-12-07 07:05",
+    "status": "done",
+    "detail": "done",
+    "runs": 49
+   },
+   {
+    "task": "scoreboard-weekly",
+    "last": "2026-12-07 07:01",
+    "status": "done",
+    "detail": "done",
+    "runs": 10
+   },
+   {
+    "task": "search-console-weekly",
+    "last": "2026-12-01 07:13",
+    "status": "failed",
+    "detail": "failed (Search Console asked for a sign-in)",
+    "runs": 10
+   },
+   {
+    "task": "social-morning",
+    "last": "2026-12-06 07:10",
+    "status": "done",
+    "detail": "done",
+    "runs": 40
+   },
+   {
+    "task": "social-publish",
+    "last": "2026-12-07 13:12",
+    "status": "done",
+    "detail": "done",
+    "runs": 124
+   }
+  ],
+  "days": [
+   {
+    "date": "2026-06-10",
+    "count": 0
+   },
+   {
+    "date": "2026-06-11",
+    "count": 0
+   },
+   {
+    "date": "2026-06-12",
+    "count": 0
+   },
+   {
+    "date": "2026-06-13",
+    "count": 0
+   },
+   {
+    "date": "2026-06-14",
+    "count": 0
+   },
+   {
+    "date": "2026-06-15",
+    "count": 0
+   },
+   {
+    "date": "2026-06-16",
+    "count": 0
+   },
+   {
+    "date": "2026-06-17",
+    "count": 0
+   },
+   {
+    "date": "2026-06-18",
+    "count": 0
+   },
+   {
+    "date": "2026-06-19",
+    "count": 0
+   },
+   {
+    "date": "2026-06-20",
+    "count": 0
+   },
+   {
+    "date": "2026-06-21",
+    "count": 0
+   },
+   {
+    "date": "2026-06-22",
+    "count": 0
+   },
+   {
+    "date": "2026-06-23",
+    "count": 0
+   },
+   {
+    "date": "2026-06-24",
+    "count": 0
+   },
+   {
+    "date": "2026-06-25",
+    "count": 0
+   },
+   {
+    "date": "2026-06-26",
+    "count": 0
+   },
+   {
+    "date": "2026-06-27",
+    "count": 0
+   },
+   {
+    "date": "2026-06-28",
+    "count": 0
+   },
+   {
+    "date": "2026-06-29",
+    "count": 0
+   },
+   {
+    "date": "2026-06-30",
+    "count": 0
+   },
+   {
+    "date": "2026-07-01",
+    "count": 0
+   },
+   {
+    "date": "2026-07-02",
+    "count": 0
+   },
+   {
+    "date": "2026-07-03",
+    "count": 0
+   },
+   {
+    "date": "2026-07-04",
+    "count": 0
+   },
+   {
+    "date": "2026-07-05",
+    "count": 0
+   },
+   {
+    "date": "2026-07-06",
+    "count": 0
+   },
+   {
+    "date": "2026-07-07",
+    "count": 0
+   },
+   {
+    "date": "2026-07-08",
+    "count": 0
+   },
+   {
+    "date": "2026-07-09",
+    "count": 0
+   },
+   {
+    "date": "2026-07-10",
+    "count": 0
+   },
+   {
+    "date": "2026-07-11",
+    "count": 0
+   },
+   {
+    "date": "2026-07-12",
+    "count": 0
+   },
+   {
+    "date": "2026-07-13",
+    "count": 0
+   },
+   {
+    "date": "2026-07-14",
+    "count": 0
+   },
+   {
+    "date": "2026-07-15",
+    "count": 0
+   },
+   {
+    "date": "2026-07-16",
+    "count": 0
+   },
+   {
+    "date": "2026-07-17",
+    "count": 0
+   },
+   {
+    "date": "2026-07-18",
+    "count": 0
+   },
+   {
+    "date": "2026-07-19",
+    "count": 0
+   },
+   {
+    "date": "2026-07-20",
+    "count": 0
+   },
+   {
+    "date": "2026-07-21",
+    "count": 0
+   },
+   {
+    "date": "2026-07-22",
+    "count": 0
+   },
+   {
+    "date": "2026-07-23",
+    "count": 0
+   },
+   {
+    "date": "2026-07-24",
+    "count": 0
+   },
+   {
+    "date": "2026-07-25",
+    "count": 0
+   },
+   {
+    "date": "2026-07-26",
+    "count": 0
+   },
+   {
+    "date": "2026-07-27",
+    "count": 0
+   },
+   {
+    "date": "2026-07-28",
+    "count": 0
+   },
+   {
+    "date": "2026-07-29",
+    "count": 0
+   },
+   {
+    "date": "2026-07-30",
+    "count": 0
+   },
+   {
+    "date": "2026-07-31",
+    "count": 0
+   },
+   {
+    "date": "2026-08-01",
+    "count": 0
+   },
+   {
+    "date": "2026-08-02",
+    "count": 0
+   },
+   {
+    "date": "2026-08-03",
+    "count": 0
+   },
+   {
+    "date": "2026-08-04",
+    "count": 0
+   },
+   {
+    "date": "2026-08-05",
+    "count": 0
+   },
+   {
+    "date": "2026-08-06",
+    "count": 0
+   },
+   {
+    "date": "2026-08-07",
+    "count": 0
+   },
+   {
+    "date": "2026-08-08",
+    "count": 0
+   },
+   {
+    "date": "2026-08-09",
+    "count": 0
+   },
+   {
+    "date": "2026-08-10",
+    "count": 0
+   },
+   {
+    "date": "2026-08-11",
+    "count": 0
+   },
+   {
+    "date": "2026-08-12",
+    "count": 0
+   },
+   {
+    "date": "2026-08-13",
+    "count": 0
+   },
+   {
+    "date": "2026-08-14",
+    "count": 0
+   },
+   {
+    "date": "2026-08-15",
+    "count": 0
+   },
+   {
+    "date": "2026-08-16",
+    "count": 0
+   },
+   {
+    "date": "2026-08-17",
+    "count": 0
+   },
+   {
+    "date": "2026-08-18",
+    "count": 0
+   },
+   {
+    "date": "2026-08-19",
+    "count": 0
+   },
+   {
+    "date": "2026-08-20",
+    "count": 0
+   },
+   {
+    "date": "2026-08-21",
+    "count": 0
+   },
+   {
+    "date": "2026-08-22",
+    "count": 0
+   },
+   {
+    "date": "2026-08-23",
+    "count": 0
+   },
+   {
+    "date": "2026-08-24",
+    "count": 0
+   },
+   {
+    "date": "2026-08-25",
+    "count": 0
+   },
+   {
+    "date": "2026-08-26",
+    "count": 0
+   },
+   {
+    "date": "2026-08-27",
+    "count": 0
+   },
+   {
+    "date": "2026-08-28",
+    "count": 0
+   },
+   {
+    "date": "2026-08-29",
+    "count": 0
+   },
+   {
+    "date": "2026-08-30",
+    "count": 0
+   },
+   {
+    "date": "2026-08-31",
+    "count": 0
+   },
+   {
+    "date": "2026-09-01",
+    "count": 0
+   },
+   {
+    "date": "2026-09-02",
+    "count": 0
+   },
+   {
+    "date": "2026-09-03",
+    "count": 0
+   },
+   {
+    "date": "2026-09-04",
+    "count": 0
+   },
+   {
+    "date": "2026-09-05",
+    "count": 0
+   },
+   {
+    "date": "2026-09-06",
+    "count": 0
+   },
+   {
+    "date": "2026-09-07",
+    "count": 0
+   },
+   {
+    "date": "2026-09-08",
+    "count": 0
+   },
+   {
+    "date": "2026-09-09",
+    "count": 0
+   },
+   {
+    "date": "2026-09-10",
+    "count": 0
+   },
+   {
+    "date": "2026-09-11",
+    "count": 0
+   },
+   {
+    "date": "2026-09-12",
+    "count": 0
+   },
+   {
+    "date": "2026-09-13",
+    "count": 0
+   },
+   {
+    "date": "2026-09-14",
+    "count": 0
+   },
+   {
+    "date": "2026-09-15",
+    "count": 0
+   },
+   {
+    "date": "2026-09-16",
+    "count": 0
+   },
+   {
+    "date": "2026-09-17",
+    "count": 0
+   },
+   {
+    "date": "2026-09-18",
+    "count": 0
+   },
+   {
+    "date": "2026-09-19",
+    "count": 0
+   },
+   {
+    "date": "2026-09-20",
+    "count": 0
+   },
+   {
+    "date": "2026-09-21",
+    "count": 0
+   },
+   {
+    "date": "2026-09-22",
+    "count": 0
+   },
+   {
+    "date": "2026-09-23",
+    "count": 0
+   },
+   {
+    "date": "2026-09-24",
+    "count": 0
+   },
+   {
+    "date": "2026-09-25",
+    "count": 0
+   },
+   {
+    "date": "2026-09-26",
+    "count": 0
+   },
+   {
+    "date": "2026-09-27",
+    "count": 0
+   },
+   {
+    "date": "2026-09-28",
+    "count": 0
+   },
+   {
+    "date": "2026-09-29",
+    "count": 6
+   },
+   {
+    "date": "2026-09-30",
+    "count": 5
+   },
+   {
+    "date": "2026-10-01",
+    "count": 4
+   },
+   {
+    "date": "2026-10-02",
+    "count": 5
+   },
+   {
+    "date": "2026-10-03",
+    "count": 3
+   },
+   {
+    "date": "2026-10-04",
+    "count": 3
+   },
+   {
+    "date": "2026-10-05",
+    "count": 7
+   },
+   {
+    "date": "2026-10-06",
+    "count": 6
+   },
+   {
+    "date": "2026-10-07",
+    "count": 5
+   },
+   {
+    "date": "2026-10-08",
+    "count": 5
+   },
+   {
+    "date": "2026-10-09",
+    "count": 5
+   },
+   {
+    "date": "2026-10-10",
+    "count": 2
+   },
+   {
+    "date": "2026-10-11",
+    "count": 2
+   },
+   {
+    "date": "2026-10-12",
+    "count": 7
+   },
+   {
+    "date": "2026-10-13",
+    "count": 6
+   },
+   {
+    "date": "2026-10-14",
+    "count": 5
+   },
+   {
+    "date": "2026-10-15",
+    "count": 5
+   },
+   {
+    "date": "2026-10-16",
+    "count": 4
+   },
+   {
+    "date": "2026-10-17",
+    "count": 3
+   },
+   {
+    "date": "2026-10-18",
+    "count": 3
+   },
+   {
+    "date": "2026-10-19",
+    "count": 6
+   },
+   {
+    "date": "2026-10-20",
+    "count": 6
+   },
+   {
+    "date": "2026-10-21",
+    "count": 5
+   },
+   {
+    "date": "2026-10-22",
+    "count": 5
+   },
+   {
+    "date": "2026-10-23",
+    "count": 5
+   },
+   {
+    "date": "2026-10-24",
+    "count": 3
+   },
+   {
+    "date": "2026-10-25",
+    "count": 2
+   },
+   {
+    "date": "2026-10-26",
+    "count": 7
+   },
+   {
+    "date": "2026-10-27",
+    "count": 10
+   },
+   {
+    "date": "2026-10-28",
+    "count": 8
+   },
+   {
+    "date": "2026-10-29",
+    "count": 9
+   },
+   {
+    "date": "2026-10-30",
+    "count": 9
+   },
+   {
+    "date": "2026-10-31",
+    "count": 7
+   },
+   {
+    "date": "2026-11-01",
+    "count": 6
+   },
+   {
+    "date": "2026-11-02",
+    "count": 11
+   },
+   {
+    "date": "2026-11-03",
+    "count": 10
+   },
+   {
+    "date": "2026-11-04",
+    "count": 9
+   },
+   {
+    "date": "2026-11-05",
+    "count": 9
+   },
+   {
+    "date": "2026-11-06",
+    "count": 8
+   },
+   {
+    "date": "2026-11-07",
+    "count": 7
+   },
+   {
+    "date": "2026-11-08",
+    "count": 7
+   },
+   {
+    "date": "2026-11-09",
+    "count": 11
+   },
+   {
+    "date": "2026-11-10",
+    "count": 10
+   },
+   {
+    "date": "2026-11-11",
+    "count": 9
+   },
+   {
+    "date": "2026-11-12",
+    "count": 9
+   },
+   {
+    "date": "2026-11-13",
+    "count": 9
+   },
+   {
+    "date": "2026-11-14",
+    "count": 7
+   },
+   {
+    "date": "2026-11-15",
+    "count": 7
+   },
+   {
+    "date": "2026-11-16",
+    "count": 11
+   },
+   {
+    "date": "2026-11-17",
+    "count": 9
+   },
+   {
+    "date": "2026-11-18",
+    "count": 9
+   },
+   {
+    "date": "2026-11-19",
+    "count": 9
+   },
+   {
+    "date": "2026-11-20",
+    "count": 9
+   },
+   {
+    "date": "2026-11-21",
+    "count": 7
+   },
+   {
+    "date": "2026-11-22",
+    "count": 7
+   },
+   {
+    "date": "2026-11-23",
+    "count": 11
+   },
+   {
+    "date": "2026-11-24",
+    "count": 10
+   },
+   {
+    "date": "2026-11-25",
+    "count": 9
+   },
+   {
+    "date": "2026-11-26",
+    "count": 8
+   },
+   {
+    "date": "2026-11-27",
+    "count": 9
+   },
+   {
+    "date": "2026-11-28",
+    "count": 7
+   },
+   {
+    "date": "2026-11-29",
+    "count": 7
+   },
+   {
+    "date": "2026-11-30",
+    "count": 11
+   },
+   {
+    "date": "2026-12-01",
+    "count": 10
+   },
+   {
+    "date": "2026-12-02",
+    "count": 9
+   },
+   {
+    "date": "2026-12-03",
+    "count": 9
+   },
+   {
+    "date": "2026-12-04",
+    "count": 9
+   },
+   {
+    "date": "2026-12-05",
+    "count": 6
+   },
+   {
+    "date": "2026-12-06",
+    "count": 7
+   },
+   {
+    "date": "2026-12-07",
+    "count": 10
+   },
+   {
+    "date": "2026-12-08",
+    "count": 0
+   }
+  ]
+ },
+ "gates": [
+  {
+   "channel": "website",
+   "tracking": "passed",
+   "passed_on": "2026-11-20",
+   "closes_on": "2026-12-25",
+   "open": true
+  },
+  {
+   "channel": "ai-answers",
+   "tracking": "passed",
+   "passed_on": "2026-11-20",
+   "closes_on": "2026-12-25",
+   "open": true
+  },
+  {
+   "channel": "seo",
+   "tracking": "passed",
+   "passed_on": "2026-11-20",
+   "closes_on": "2026-12-25",
+   "open": true
+  },
+  {
+   "channel": "cold-email",
+   "tracking": "passed",
+   "passed_on": "2026-11-24",
+   "closes_on": "2026-12-29",
+   "open": true
+  },
+  {
+   "channel": "linkedin",
+   "tracking": "passed",
+   "passed_on": "2026-11-24",
+   "closes_on": "2026-12-29",
+   "open": true
+  },
+  {
+   "channel": "producthunt",
+   "tracking": "passed",
+   "passed_on": "2026-11-12",
+   "closes_on": "2026-12-17",
+   "open": true
+  },
+  {
+   "channel": "directories",
+   "tracking": "not run",
+   "passed_on": null,
+   "closes_on": null,
+   "open": false
+  },
+  {
+   "channel": "review-sites",
+   "tracking": "not run",
+   "passed_on": null,
+   "closes_on": null,
+   "open": false
+  },
+  {
+   "channel": "marketplaces",
+   "tracking": "not run",
+   "passed_on": null,
+   "closes_on": null,
+   "open": false
+  },
+  {
+   "channel": "newsletters",
+   "tracking": "not run",
+   "passed_on": null,
+   "closes_on": null,
+   "open": false
+  },
+  {
+   "channel": "communities",
+   "tracking": "not run",
+   "passed_on": null,
+   "closes_on": null,
+   "open": false
+  }
+ ],
+ "holds": [
+  {
+   "hold": "No pricing claims in outreach",
+   "owner": "Maya",
+   "expires": "2027-01-15",
+   "expired": false
+  }
+ ]
+}

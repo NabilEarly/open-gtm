@@ -32,3 +32,17 @@ jobs:
           node-version: 24
       - run: npm install -g @anthropic-ai/claude-code
       - run: claude plugin validate . --strict
+
+  dashboard:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: skills/pipelines/dashboard
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run build

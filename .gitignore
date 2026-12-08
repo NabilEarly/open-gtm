@@ -8,3 +8,4 @@ gtm/private/
 .env
 .env.*
 *.local.json
+skills/pipelines/dashboard/dist/
