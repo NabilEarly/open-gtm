@@ -1,0 +1,31 @@
+{
+  "site": "https://example.com",
+  "go_path": "/go/",
+  "mediums": ["email", "social", "paid_social", "cpc", "display", "referral", "affiliate", "audio", "paid_newsletter", "paid_podcast", "ai-assistant", "sms"],
+  "channels": {
+    "own-email":    {"source": "newsletter",  "medium": "email",           "content": "<link-place>"},
+    "cold-email":   {"source": "outbound",    "medium": "email",           "content": "step-1"},
+    "oss-outreach": {"source": "github",      "medium": "referral",        "content": "issue"},
+    "linkedin":     {"source": "linkedin",    "medium": "social",          "content": "post-<slug>"},
+    "x":            {"source": "x",           "medium": "social",          "content": "post-<slug>"},
+    "reddit":       {"source": "reddit",      "medium": "social",          "content": "r-<subreddit>"},
+    "communities":  {"source": "<community>", "medium": "social",          "content": "post-<slug>"},
+    "hackernews":   {"source": "hackernews",  "medium": "social",          "clean_url": true},
+    "producthunt":  {"source": "producthunt", "medium": "referral",        "content": "listing"},
+    "directories":  {"source": "<directory>", "medium": "referral",        "content": "listing"},
+    "review-sites": {"source": "<site>",      "medium": "referral",        "content": "profile"},
+    "marketplaces": {"source": "<marketplace>", "medium": "referral",      "content": "listing"},
+    "newsletters":  {"source": "<newsletter>", "medium": "paid_newsletter", "content": "<slot>"},
+    "podcasts":     {"source": "<podcast>",   "medium": "paid_podcast",    "content": "<episode>"},
+    "affiliates":   {"source": "<partner>",   "medium": "affiliate",       "content": "<placement>"},
+    "ai-assistants": {"source": "<client>",   "medium": "ai-assistant",    "content": "<surface>"},
+    "bio":          {"source": "<site>",      "medium": "referral",        "content": "bio"},
+    "google-ads":   {"source": "google",      "medium": "cpc",             "content": "<ad>"},
+    "linkedin-ads": {"source": "linkedin",    "medium": "paid_social",     "content": "<ad>"},
+    "meta-ads":     {"source": "meta",        "medium": "paid_social",     "content": "<ad>"},
+    "reddit-ads":   {"source": "reddit",      "medium": "paid_social",     "content": "<ad>"},
+    "x-ads":        {"source": "x",           "medium": "paid_social",     "content": "<ad>"},
+    "sponsorships": {"source": "<sponsor>",   "medium": "display",         "content": "<placement>"}
+  },
+  "extra_sources": []
+}
