@@ -1,0 +1,44 @@
+{
+  "_read_me": "Field limits as read from each platform on the date given. Platforms change these; read the live form before submitting and update this file.",
+  "producthunt": {
+    "checked": "2026-12-07",
+    "source": "https://www.producthunt.com/launch/preparing-for-launch and https://help.producthunt.com/posting/how-to-post-a-product",
+    "fields": {
+      "name": {"max": 40, "required": true},
+      "tagline": {"max": 60, "required": true, "static": true},
+      "description": {"max": 260, "required": true, "static": true, "note": "the launch guide says 500 and the help article says 260; 260 satisfies both"},
+      "topics": {"max_items": 3, "required": true},
+      "first_comment": {"max": 5000, "required": true}
+    },
+    "images": {"thumbnail": "240x240, under 2 MB; a GIF's first frame must work as a still", "gallery": "at least 2 images; 1270x760 is the common size (third-party guides)"}
+  },
+  "betalist": {
+    "checked": "2026-12-07",
+    "source": "https://betalist.com/agent",
+    "fields": {
+      "name": {"max": 255, "required": true},
+      "pitch": {"max": 75, "required": true, "static": true, "no_name": true},
+      "description": {"max": 700, "required": true, "static": true},
+      "topics": {"max_items": 5}
+    }
+  },
+  "directory": {
+    "checked": "2026-12-07",
+    "source": "the canonical lengths most directories accept",
+    "fields": {
+      "name": {"max": 40, "required": true},
+      "short": {"max": 60, "required": true, "static": true},
+      "description": {"max": 500, "required": true, "static": true}
+    }
+  },
+  "linkedin_post": {
+    "checked": "2026-12-07",
+    "source": "LinkedIn post composer",
+    "fields": {"text": {"max": 3000, "required": true}}
+  },
+  "x_post": {
+    "checked": "2026-12-07",
+    "source": "X post composer, standard accounts",
+    "fields": {"text": {"max": 280, "required": true}}
+  }
+}
