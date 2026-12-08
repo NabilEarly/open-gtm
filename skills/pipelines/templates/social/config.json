@@ -1,0 +1,16 @@
+{
+  "approver": "{{APPROVER}}",
+  "timezone": "{{TIMEZONE}}",
+  "slots": ["10:00", "13:00", "16:00"],
+  "max_per_day": 3,
+  "window_days": 3,
+  "min_gap_minutes": 100,
+  "due_early_minutes": 10,
+  "lock_stale_minutes": 30,
+  "x_max_weight": 270,
+  "linkedin_min": 250,
+  "linkedin_max": 1500,
+  "banned_words": [],
+  "domain_like_names": [],
+  "tagged_link_domains": ["{{DOMAIN}}"]
+}
