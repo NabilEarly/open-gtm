@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+out/
+evals/results/
+gtm/private/
+.env
+.env.*
+*.local.json

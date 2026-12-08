@@ -1,0 +1,17 @@
+{
+  "name": "open-gtm",
+  "description": "open-gtm: go-to-market skills for B2B companies, run by your agent, approved by you.",
+  "owner": {
+    "name": "Nabil A",
+    "url": "https://github.com/NabilEarly"
+  },
+  "plugins": [
+    {
+      "name": "open-gtm",
+      "source": "./",
+      "description": "Nine go-to-market skills for B2B companies: start, tracking, aeo-geo, seo, cold-email, oss-outreach, launches, paid-ads and pipelines. Nothing goes out without your approval.",
+      "license": "MIT",
+      "homepage": "https://github.com/NabilEarly/open-gtm"
+    }
+  ]
+}

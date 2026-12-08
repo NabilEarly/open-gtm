@@ -1,0 +1,13 @@
+{
+  "name": "open-gtm",
+  "version": "0.1.0",
+  "description": "Go-to-market skills for B2B companies that your agent runs while you approve what goes out: setup, tracking, AI answers, SEO, researched outbound, open-source outreach, launches, paid ads and the daily pipelines that run them.",
+  "author": {
+    "name": "Nabil A",
+    "url": "https://github.com/NabilEarly"
+  },
+  "homepage": "https://github.com/NabilEarly/open-gtm",
+  "repository": "https://github.com/NabilEarly/open-gtm",
+  "license": "MIT",
+  "keywords": ["go-to-market", "b2b", "marketing", "growth", "aeo", "geo", "seo", "cold-email", "launches", "paid-ads", "attribution"]
+}

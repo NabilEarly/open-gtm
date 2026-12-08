@@ -1,0 +1,24 @@
+name: A platform or rule changed
+description: A limit, price, policy or flow a skill depends on is out of date
+labels: [facts]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      placeholder: e.g. launches
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What changed
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source and the date you checked it
+      placeholder: https://... checked 2027-01-15
+    validations:
+      required: true
