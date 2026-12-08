@@ -1,0 +1,12 @@
+{
+  "_read_me": "Median costs by channel from published benchmarks, each with its source and date. Your own costs will differ; use these to see whether a channel can work at all before you spend.",
+  "channels": {
+    "linkedin": {"cpc": 9.39, "cpl": 202, "source": "Metadata.io LinkedIn benchmarks", "date": "2026-09-11", "fits": "high-value B2B, job-title targeting"},
+    "google-search": {"cpc": 5.87, "cpl": 93.69, "source": "LocaliQ, business services", "date": "2026-05-26", "fits": "buyers already searching for the problem"},
+    "google-search-b2b-saas": {"cpc": 9.76, "cpl": 524, "source": "Metadata.io B2B set", "date": "2026-08-25", "fits": "competitive B2B software terms"},
+    "meta": {"cpc": 1.95, "cpl": 145, "source": "Metadata.io, Facebook", "date": "2026-09-11", "fits": "small-business buyers, retargeting"},
+    "reddit": {"cpc": 0.35, "cpl": 658, "source": "Spacestation, US average CPC; B2B SaaS cost per lead", "date": "2026-10-02", "fits": "niche communities; conversions objective only"},
+    "x": {"cpm": 10, "source": "Affect, B2B", "date": "2026-07-17", "fits": "promoting the founder's best posts"},
+    "developer-networks": {"cpm": 5, "minimum": 1000, "source": "EthicalAds published CPM range and minimum", "date": "2026-12-07", "fits": "developer products only"}
+  }
+}
