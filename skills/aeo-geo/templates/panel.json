@@ -1,0 +1,16 @@
+{
+  "_read_me": "Models and prices were set on 2026-12-07. Check each provider's model list and pricing page before the first run, and write the date you checked next to each price.",
+  "out": "gtm/aeo/panel",
+  "caps": {"max_calls": 200, "max_usd": 10, "max_minutes": 40},
+  "engines": {
+    "openai":     {"model": "gpt-6.2-sol",       "price": {"input_per_mtok": null, "output_per_mtok": null, "per_search": null, "checked": null}},
+    "anthropic":  {"model": "claude-opus-5-5",   "price": {"input_per_mtok": 4.0,  "output_per_mtok": 20.0, "per_search": null, "checked": "2026-11-03"}},
+    "perplexity": {"model": "fast",              "price": {"input_per_mtok": null, "output_per_mtok": null, "per_search": 0.001, "checked": "2026-12-07 (search only; tokens not checked)"}},
+    "gemini":     {"model": "gemini-3.8-flash",  "price": {"input_per_mtok": null, "output_per_mtok": null, "per_search": null, "checked": null}}
+  },
+  "judge": {"engine": "anthropic", "model": "claude-opus-5-5"},
+  "questions": [
+    {"key": "best-invoicing-small-agency", "text": "what is the best invoicing tool for a 10 person design agency"},
+    {"key": "stop-clients-paying-late", "text": "how do i stop clients paying my agency late without awkward emails"}
+  ]
+}

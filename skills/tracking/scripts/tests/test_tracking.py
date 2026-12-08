@@ -56,6 +56,11 @@ class CheckLinksTest(unittest.TestCase):
             "/home": (200, None),
         })
 
+    @classmethod
+    def tearDownClass(cls):
+        cls.server.shutdown()
+        cls.server.server_close()
+
     def test_planted_redirect_that_drops_tags_is_caught(self):
         r = check_links.check(self.base + "/old-pricing?utm_source=linkedin&utm_medium=social&utm_campaign=202612-launch-v2")
         self.assertFalse(r["ok"])

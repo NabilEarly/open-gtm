@@ -1,0 +1,15 @@
+{
+  "brand": "Ledgerloop",
+  "aliases": ["Ledger Loop"],
+  "domain": "ledgerloop.example",
+  "sells": "invoicing that sends, reminds and reconciles for small agencies",
+  "market": "US",
+  "competitors": {
+    "Invoicely Pro": {"domain": "invoicelypro.example", "aliases": ["Invoicely"]},
+    "PaidLater": "paidlater.example",
+    "Billstack": {"domain": "billstack.example", "aliases": []}
+  },
+  "not_confused_with": [
+    {"name": "Ledger Loop Accounting LLP", "domain": "ledgerloopllp.example", "terms": ["accounting firm", "tax returns"]}
+  ]
+}
