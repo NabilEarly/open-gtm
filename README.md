@@ -129,7 +129,7 @@ Paid acquisition in the order that avoids wasting money. A readiness check comes
 
 ### [pipelines](skills/pipelines/)
 
-Scheduled-task recipes that run all of it every day: prospecting, evidence and drafts, outreach queues, guides, the Search Console read, the weekly scoreboard, social drafts and publishing, and monthly re-tests. It also includes the patterns that keep unattended runs safe: numbered queues, sign-offs bound to a hash of the exact text, append-only ledgers and locks.
+Fourteen scheduled-task recipes that run the rest every day once each skill has run by hand: prospecting, evidence and drafts, the open-source queue, guides, the Search Console read, the AI answer panel and its monthly re-check, the weekly scoreboard, social drafts and publishing, tracking re-tests, listing checks, ads reviews and the launch-day watch. Each is filled from your profile into a prompt that stands on its own, for Claude Code scheduled tasks or for cron with any agent. It also includes the patterns that keep unattended runs safe: numbered queues read with one shared grammar, sign-offs bound to a hash of the exact text, append-only ledgers, locks, and stop and restart.
 
 ## What it costs to run
 
@@ -143,8 +143,12 @@ Scheduled-task recipes that run all of it every day: prospecting, evidence and d
 | A lead database such as Apollo | Free tier or paid credits; each run has a credit budget you set | cold-email |
 | AI engine APIs for the weekly panel | Pay per call; the script will not run without a spend cap | aeo-geo |
 | A GitHub token | Free | oss-outreach |
+| IndexNow, Brave's URL submission | Free | seo |
+| Brave Search API for monthly rank checks | Optional; without a key the check is done by hand | aeo-geo |
 | Launch platforms and directories | Free tiers by default; paid placements only if you choose them | launches |
+| An image model for ad backgrounds | Optional: a ChatGPT plan, an image API paid per image, or none (backgrounds drawn in code) | paid-ads |
 | Ads | Your budget, only after the readiness check passes | paid-ads |
+| Scheduled runs | Part of your agent plan's usage; local tasks need the computer awake | pipelines |
 
 ## What it never does on its own
 
@@ -172,11 +176,12 @@ open-gtm/
 │   ├── launches/       platform table, launch kits, listing register, checks
 │   ├── paid-ads/       readiness, payback math, channel playbooks, ad renderer
 │   └── pipelines/      scheduled-task recipes, approval patterns, publish tool
+├── evals/              plugin eval cases: each skill's trigger, unrelated requests, tracking gates
 ├── assets/             the images in this README, drawn in code
 └── tools/              repo checks and the asset builder
 ```
 
-Each skill holds a `SKILL.md` and, as it needs them, `references/` (checklists, platform specs, rules), `templates/` (prompts and copy shapes with placeholders) and `scripts/` (small tools, each with tests).
+Each skill holds a `SKILL.md` and, as it needs them, `references/` (checklists, platform specs, rules), `templates/` (prompts and copy shapes with placeholders), `scripts/` (small tools, each with tests) and `examples/` (finished work for made-up companies). The pipelines skill adds `recipes/`, one scheduled task each.
 
 ## FAQ
 

@@ -80,7 +80,7 @@ Each skill's `SKILL.md` lists its scripts and when to run them.
 
 ## Working on this repo
 
-- Run everything before you commit: `bash tools/test_all.sh` (house-style lint, every script's tests) and `claude plugin validate . --strict`.
+- Run everything before you commit: `bash tools/test_all.sh` (house-style lint, every script's tests) and `claude plugin validate . --strict`. When a skill's `description` changes, update its case in `evals/` and run `claude plugin eval .` as `evals/README.md` says.
 - Examples use made-up companies on the reserved `.example` domain (`ledgerloop.example`, `kestrel-assurance.example`, `quillstack.example`). Never name a real customer, prospect, maintainer, project or person who was contacted.
 - Outside facts that a skill depends on (platform limits, prices, policies) carry a source and the date they were checked.
 - Images are drawn in code: `python3 tools/build_assets.py` writes every SVG in `assets/`, and `python3 tools/render_png.py` turns one into a PNG.

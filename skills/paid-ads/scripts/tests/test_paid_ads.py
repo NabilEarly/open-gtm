@@ -53,7 +53,8 @@ class RenderTest(unittest.TestCase):
         spec = os.path.join(self.tmp, "ads.json")
         with open(os.path.join(SKILL, "templates", "ads.json")) as f:
             data = json.load(f)
-        open(os.path.join(self.tmp, "shot.png"), "wb").write(b"")
+        with open(os.path.join(self.tmp, "shot.png"), "wb") as f:
+            f.write(b"")
         data["ads"][0]["proof"] = {"screenshot": "shot.png"}
         data["platforms"] = ["meta", "google"]
         with open(spec, "w") as f:

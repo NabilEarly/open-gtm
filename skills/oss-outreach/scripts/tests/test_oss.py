@@ -145,7 +145,8 @@ class PipelineTest(unittest.TestCase):
         op.record(self.db, self.db_path, "a/one", "sent", "comment", "https://github.com/a/one/issues/1#issuecomment-99", caps=caps)
         self.run_through_verify()
         op.record(self.db, self.db_path, "smallorg/x", "drafted")
-        open(os.path.join(os.path.dirname(self.db_path), "HALT"), "w").write("maintainer asked us to stop")
+        with open(os.path.join(os.path.dirname(self.db_path), "HALT"), "w") as f:
+            f.write("maintainer asked us to stop")
         with self.assertRaises(SystemExit):
             op.record(self.db, self.db_path, "d/four", "sent", "comment", caps=caps)
 
