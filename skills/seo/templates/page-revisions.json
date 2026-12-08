@@ -1,0 +1,8 @@
+{
+  "_read_me": "One entry per page kind. Move a kind's date only when a template change changes what its pages say, and write why. The longest matching prefix wins.",
+  "kinds": [
+    {"kind": "static", "prefix": "/", "date": "2026-12-07", "why": "first revision", "templates": ["src/pages/*"]},
+    {"kind": "guide", "prefix": "/guides/", "date": "2026-12-07", "why": "first revision", "templates": ["src/guides/Guide*"]},
+    {"kind": "integration", "prefix": "/integrations/", "date": "2026-12-07", "why": "first revision", "templates": ["src/integrations/*"]}
+  ]
+}

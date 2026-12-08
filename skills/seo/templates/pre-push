@@ -1,0 +1,14 @@
+#!/bin/sh
+# Builds the site and checks it before every push. Settings:
+BUILD_CMD="npm run build"
+BUILD_DIR="dist"
+SITE="https://example.com"
+SEO_TOOLS="tools/seo"          # where you copied seo_check.py and revisions_guard.py
+REVISIONS="gtm/seo/page-revisions.json"
+
+set -e
+$BUILD_CMD
+python3 "$SEO_TOOLS/seo_check.py" dist --dir "$BUILD_DIR" --site "$SITE" --revisions "$REVISIONS"
+RANGE="@{push}..HEAD"
+git rev-parse "@{push}" >/dev/null 2>&1 || RANGE="origin/main..HEAD"
+python3 "$SEO_TOOLS/revisions_guard.py" --revisions "$REVISIONS" --range "$RANGE"
