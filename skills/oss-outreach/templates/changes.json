@@ -1,0 +1,29 @@
+{
+  "_read_me": "The dated changes your product knows about. Example for Quillstack, a made-up developer SDK company. Each needs the exact text that appears in code (literal), the date, the official source and the replacement. before_days and after_days set the window in which it is worth telling anyone (default 60 days before, 30 after).",
+  "changes": [
+    {
+      "id": "quillstack-api-v1-removed",
+      "literal": "api.quillstack.example/v1",
+      "kind": "api",
+      "date": "2027-02-01",
+      "title": "The Quillstack v1 API is removed on 1 February 2027",
+      "source": "https://docs.quillstack.example/changelog#v1-removal",
+      "replacement": "api.quillstack.example/v2",
+      "query_extra": "",
+      "before_days": 90,
+      "after_days": 30
+    },
+    {
+      "id": "runtime-eol-example",
+      "literal": "node-version: 18",
+      "kind": "runtime",
+      "date": "2025-04-30",
+      "title": "Node.js 18 reached end of life on 30 April 2025",
+      "source": "https://nodejs.org/en/about/previous-releases",
+      "replacement": "node-version: 22 or 24",
+      "query_extra": "path:.github/workflows",
+      "before_days": 60,
+      "after_days": 400
+    }
+  ]
+}

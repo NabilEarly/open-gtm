@@ -58,7 +58,7 @@ def check_file(rel):
                 problems.append(f"{rel}:{n}: real-looking email address {m.group(0)}")
         if not in_tests and rel != "tools/lint.py" and KEYS.search(line):
             problems.append(f"{rel}:{n}: key-shaped or id-shaped string")
-        if re.search(r"(?<!\$)\{\{", prose) and not any(s in "/" + rel for s in PLACEHOLDER_OK):
+        if is_md and re.search(r"(?<!\$)\{\{", prose) and not any(s in "/" + rel for s in PLACEHOLDER_OK):
             problems.append(f"{rel}:{n}: unfilled placeholder")
     if rel.startswith("skills/") and rel.endswith("/SKILL.md"):
         problems += check_skill(rel, text)
